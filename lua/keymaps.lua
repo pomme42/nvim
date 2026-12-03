@@ -10,6 +10,9 @@ vim.keymap.set("n", "<C-l>", "<C-w>l")
 
 vim.keymap.set("n", "<Leader>e", ":Ex<Esc>")
 
+vim.keymap.set("n", "<Leader>th", ":sp +ter<Cr>i")
+vim.keymap.set("t", "jf", "<C-\\><C-N>")
+
 vim.keymap.set("n", "<Leader>dk", vim.diagnostic.open_float)
 vim.keymap.set("n", "<Leader>dp", function ()
 	vim.diagnostic.jump({count= -1, float = true})
