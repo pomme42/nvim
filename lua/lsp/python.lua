@@ -22,7 +22,16 @@ vim.lsp.config['python_lsp'] = {
 				pyls_isort = { enabled = true },
 			},
 		},
-	}
+	},
+	on_attach = function(client, bufnr)
+		vim.lsp.completion.enable(true, client.id, bufnr, {
+			autotrigger = true,
+			convert = function(item)
+				return { abbr = item.label:gsub("%b()", "") }
+			end,
+		})
+		vim.keymap.set("i", "<C-space>", vim.lsp.completion.get, { desc = "trigger autocompletion" })
+	end
 }
 vim.lsp.enable("python_lsp")
 vim.cmd("autocmd BufWritePre *.py lua vim.lsp.buf.format({ async = false })")
