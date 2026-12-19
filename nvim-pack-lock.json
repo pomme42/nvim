@@ -1,5 +1,9 @@
 {
   "plugins": {
+    "42header": {
+      "rev": "b0cecced5b0c9d19a767512aea568beec1e763ca",
+      "src": "https://github.com/42Paris/42header"
+    },
     "auto-pairs": {
       "rev": "39f06b873a8449af8ff6a3eee716d3da14d63a76",
       "src": "https://github.com/jiangmiao/auto-pairs.git"
